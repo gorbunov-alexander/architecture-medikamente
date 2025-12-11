@@ -1,0 +1,67 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" version="29.2.6">
+  <diagram id="dfd-current-l1" name="DFD Level 1 - Current">
+    <mxGraphModel dx="2946" dy="1103" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="300" pageHeight="150" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="S7A3pNphGNPhI-Z4763o-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="P8&lt;br&gt;Назначение анализа и просмотр результатов" vertex="1">
+          <mxGeometry height="90" width="220" x="310" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="admin" parent="1" style="shape=ext;rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Врач" vertex="1">
+          <mxGeometry height="60" width="140" x="10" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="d4" parent="1" style="shape=datastore;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="D1&lt;br&gt;Журнал анализов" vertex="1">
+          <mxGeometry height="70" width="200" x="680" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="doctor_p5" edge="1" parent="1" source="admin" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="310" y="70" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="S7A3pNphGNPhI-Z4763o-3" connectable="0" parent="doctor_p5" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0); font-family: monospace; font-size: 0px; text-align: start; background-color: rgb(236, 236, 236);&quot;&gt;%3CmxGraphModel%3E%3Croot%3E%3CmxCell%20id%3D%220%22%2F%3E%3CmxCell%20id%3D%221%22%20parent%3D%220%22%2F%3E%3CmxCell%20id%3D%222%22%20connectable%3D%220%22%20parent%3D%221%22%20style%3D%22edgeLabel%3Bhtml%3D1%3Balign%3Dcenter%3BverticalAlign%3Dmiddle%3Bresizable%3D0%3Bpoints%3D%5B%5D%3B%22%20value%3D%22%D0%A2%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20token_id%2C%20%D0%B1%D0%B5%D0%B7%20PII%22%20vertex%3D%221%22%3E%3CmxGeometry%20x%3D%22240%22%20y%3D%22235%22%20as%3D%22geometry%22%2F%3E%3C%2FmxCell%3E%3C%2Froot%3E%3C%2FmxGraphModel%3E&lt;/span&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.3231" as="geometry">
+            <mxPoint x="16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SVj5wBE--SFI4q2tQBUL-7" connectable="0" parent="doctor_p5" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Только token_id, без PII" vertex="1">
+          <mxGeometry relative="1" x="-0.1375" y="-2" as="geometry">
+            <mxPoint x="201" y="28" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="S7A3pNphGNPhI-Z4763o-2" edge="1" parent="1" source="S7A3pNphGNPhI-Z4763o-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="d4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l1ALLDz9KETxEl3wettd-6" edge="1" parent="1" source="2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="d4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="P9&lt;br&gt;Результаты анализов" vertex="1">
+          <mxGeometry height="90" width="220" x="340" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="4" edge="1" parent="1" source="3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CNJdsvum933S4Qw5n4Jz-5" connectable="0" parent="4" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Только token_id, без PII" vertex="1">
+          <mxGeometry relative="1" x="-0.4111" y="3" as="geometry">
+            <mxPoint x="237" y="-27" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SVj5wBE--SFI4q2tQBUL-8" connectable="0" parent="4" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="mTLS" vertex="1">
+          <mxGeometry relative="1" x="-0.5" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3" parent="1" style="shape=ext;rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Лаборатория" vertex="1">
+          <mxGeometry height="60" width="140" x="20" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="CNJdsvum933S4Qw5n4Jz-6" connectable="0" parent="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0); font-family: monospace; font-size: 0px; text-align: start; background-color: rgb(236, 236, 236);&quot;&gt;%3CmxGraphModel%3E%3Croot%3E%3CmxCell%20id%3D%220%22%2F%3E%3CmxCell%20id%3D%221%22%20parent%3D%220%22%2F%3E%3CmxCell%20id%3D%222%22%20parent%3D%221%22%20style%3D%22rounded%3D0%3BwhiteSpace%3Dwrap%3Bhtml%3D1%3B%22%20value%3D%22%26lt%3Bspan%20style%3D%26quot%3Bcolor%3A%20oklch(0.3039%200.04%20213.68)%3B%20font-family%3A%20fkGroteskNeue%2C%20ui-sans-serif%2C%20system-ui%2C%20-apple-system%2C%20BlinkMacSystemFont%2C%20%26amp%3Bquot%3BSegoe%20UI%26amp%3Bquot%3B%2C%20Roboto%2C%20%26amp%3Bquot%3BHelvetica%20Neue%26amp%3Bquot%3B%2C%20Arial%2C%20%26amp%3Bquot%3BNoto%20Sans%26amp%3Bquot%3B%2C%20sans-serif%2C%20%26amp%3Bquot%3BApple%20Color%20Emoji%26amp%3Bquot%3B%2C%20%26amp%3Bquot%3BSegoe%20UI%20Emoji%26amp%3Bquot%3B%2C%20%26amp%3Bquot%3BSegoe%20UI%20Symbol%26amp%3Bquot%3B%2C%20%26amp%3Bquot%3BNoto%20Color%20Emoji%26amp%3Bquot%3B%2C%20%26amp%3Bquot%3BHiragino%20Sans%26amp%3Bquot%3B%2C%20%26amp%3Bquot%3BPingFang%20SC%26amp%3Bquot%3B%2C%20%26amp%3Bquot%3BApple%20SD%20Gothic%20Neo%26amp%3Bquot%3B%2C%20%26amp%3Bquot%3BYu%20Gothic%26amp%3Bquot%3B%2C%20%26amp%3Bquot%3BMicrosoft%20YaHei%26amp%3Bquot%3B%2C%20%26amp%3Bquot%3BMicrosoft%20JhengHei%26amp%3Bquot%3B%2C%20Meiryo%3B%20letter-spacing%3A%200.08px%3B%20text-align%3A%20start%3B%20background-color%3A%20oklch(0.9902%200.004%20106.47)%3B%26quot%3B%26gt%3B%26lt%3Bfont%26gt%3BEncrypt%2C%20Tagging%3A%20PII%2C%20PHI%2C%20FIN%2C%20%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%20%D1%87%D0%B5%D1%80%D0%B5%D0%B7%20%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D1%81%E2%80%91%D1%81%D0%BB%D0%BE%D0%B9%C2%BB%26lt%3B%2Ffont%26gt%3B%26lt%3B%2Fspan%26gt%3B%22%20vertex%3D%221%22%3E%3CmxGeometry%20height%3D%2240%22%20width%3D%22210%22%20x%3D%22615%22%20y%3D%2210%22%20as%3D%22geometry%22%2F%3E%3C%2FmxCell%3E%3C%2Froot%3E%3C%2FmxGraphModel%3E&lt;/span&gt;" vertex="1">
+          <mxGeometry x="240" y="240" as="geometry">
+            <mxPoint x="-4" y="-59" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SVj5wBE--SFI4q2tQBUL-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;color: oklch(0.3039 0.04 213.68); font-family: fkGroteskNeue, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, &amp;quot;Helvetica Neue&amp;quot;, Arial, &amp;quot;Noto Sans&amp;quot;, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;, &amp;quot;Noto Color Emoji&amp;quot;, &amp;quot;Hiragino Sans&amp;quot;, &amp;quot;PingFang SC&amp;quot;, &amp;quot;Apple SD Gothic Neo&amp;quot;, &amp;quot;Yu Gothic&amp;quot;, &amp;quot;Microsoft YaHei&amp;quot;, &amp;quot;Microsoft JhengHei&amp;quot;, Meiryo; letter-spacing: 0.08px; text-align: start; background-color: oklch(0.9902 0.004 106.47);&quot;&gt;&lt;font&gt;Encrypt, Tagging: PII, PHI, FIN, доступ через сервис‑слой»&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="40" width="210" x="675" y="90" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
